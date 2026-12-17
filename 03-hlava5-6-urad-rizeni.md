@@ -825,7 +825,7 @@ Povinnost uvést **účel** je klíčovým prvkem souladu s požadavky ECN+: čl
 
 § 21f normuje tzv. **šetření na místě v obchodních prostorách**, v anglosaské terminologii označované jako *dawn raid* (ranní razie). Tento nástroj je nejinvazivnějším vyšetřovacím prostředkem ÚOHS a zároveň nejdůležitějším nástrojem pro odhalování utajovaných horizontálních dohod (kartelů), kde písemné důkazy jsou záměrně skrývány nebo likvidovány.
 
-Zákonný základ na unijní úrovni: čl. 20 nařízení č. 1/2003 a čl. 6 směrnice ECN+ zavazují členské státy zajistit, aby vnitrostátní soutěžní orgány disponovaly alespoň rovnocennými vyšetřovacími pravomocemi při aplikaci čl. 101 a 102 SFEU. § 21f tuto povinnost plní a jeho interpretace musí být v souladu s interpretací odpovídajících oprávnění Komise vymezenou SDEÚ (zejm. ve věcech *Roquette Frères*, C-94/00 a *Deutsche Bahn*, T-351/94).
+Zákonný základ na unijní úrovni: čl. 20 nařízení č. 1/2003 a čl. 6 směrnice ECN+ zavazují členské státy zajistit, aby vnitrostátní soutěžní orgány disponovaly alespoň rovnocennými vyšetřovacími pravomocemi při aplikaci čl. 101 a 102 SFEU. § 21f tuto povinnost plní a jeho interpretace musí být v souladu s interpretací odpovídajících oprávnění Komise vymezenou SDEÚ (zejm. ve věcech *Roquette Frères*, C-94/00 a *Deutsche Bahn*, C-583/13 P).
 
 #### Věcný rozsah pojmu „obchodní prostory" (odst. 1)
 
@@ -878,7 +878,7 @@ Rozšíření režimu § 21f na prostory orgánů veřejné správy (odst. 8) je
 - *Komentované ustanovení:* § 21f odst. 1 (povinnost podrobit se šetření v obchodních prostorách), odst. 2 písm. a)–f) (katalog oprávnění: vstup, ověření povahy, nahlížení bez ohledu na formu, kopírování, pečetění, vyžádání součinnosti a vysvětlení), odst. 4 (nucený přístup), odst. 5 (náležitosti pověření), odst. 6 (poučovací povinnost), odst. 7 (žaloba proti šetření).
 - *Související ustanovení téhož zákona:* § 21g (jiné než obchodní prostory — vyšší ochrana, souhlas soudu), § 21e (povinnost součinnosti), § 22 a násl. (sankce za maření šetření).
 - *Související předpisy:* čl. 20 nařízení č. 1/2003 a čl. 6 směrnice 2019/1 (ECN+) — rovnocenné vyšetřovací pravomoci; § 82 SŘS (žaloba proti nezákonnému zásahu); čl. 6 odst. 1 EÚLP (spravedlivý proces).
-- *Judikatura:* k mezím šetření a soudní kontrole srov. Roquette Frères (C-94/00), Deutsche Bahn (T-351/94) a k požadavku efektivní soudní kontroly vstupů Société Colas Est v. Francie (stížnost č. 37971/97); k vysvětlením k dokumentům vs. sebeobviňování Mannesmannröhren-Werke (T-112/98).
+- *Judikatura:* k mezím šetření a soudní kontrole srov. Roquette Frères (C-94/00), Deutsche Bahn (C-583/13 P) a k požadavku efektivní soudní kontroly vstupů Société Colas Est v. Francie (stížnost č. 37971/97); k vysvětlením k dokumentům vs. sebeobviňování Mannesmannröhren-Werke (T-112/98).
 
 **4. Subsumpce.** Sídlo výrobce je obchodním prostorem (funkční kritérium — užívání při soutěžní činnosti). Pověření identifikuje soutěžitele, předmět a datum zahájení → splňuje odst. 5; poučení o důvodu, účelu, právech a možnosti pokuty bylo provedeno → splňuje odst. 6. Kopírování záznamů „bez ohledu na formu uložení" zahrnuje i cloudová data přístupná z prostor (odst. 2 písm. c), d)) — pokud spadají do předmětu šetření. Pečetění kanceláře na nezbytnou dobu je kryto odst. 2 písm. e).
 
